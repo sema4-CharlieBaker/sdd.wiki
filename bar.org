@@ -1,7 +1,7 @@
 * hello universe
 this is a link to [[file:foo.org][descr]]
 
-![[./images/branching_strategy.png]]
+[[./images/branching_strategy.png]]
 
 
 
