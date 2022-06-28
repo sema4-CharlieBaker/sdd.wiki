@@ -10,5 +10,5 @@
 
 this is a link to [descr](foo.md)
 
-[branching strategy](images/branching_strategy.png)
+![branching strategy](images/branching_strategy.png)
 
