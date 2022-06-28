@@ -1,0 +1,2 @@
+* hello universe
+this is a link to [[file:foo.org][descr]]
