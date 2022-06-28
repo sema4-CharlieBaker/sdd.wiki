@@ -3,7 +3,7 @@ this is a link to [[file:foo.org][descr]]
 
 #+CAPTION: This is the caption for the next figure link (or table)
 #+NAME:   fig:SED-HR4049
-[[file:branching_strategy-Page-7.drawio.svg][someimage]]
+[[file:branching_strategy.png][picture]]
 
 
 
