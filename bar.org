@@ -17,6 +17,11 @@ links need to be relative!
   )
 #+END_SRC
 
+| a   | table |      with | columns |
+|-----+-------+-----------+---------|
+| one |     2 |    123.34 | $10.34  |
+| two |     2 | 121243.34 | $10.34  |
+
 
 
 
