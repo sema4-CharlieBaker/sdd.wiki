@@ -1,7 +1,21 @@
 * hello universe
 this is a link to [[file:foo.org][descr]]
 
+links need to be relative!
+
 [[/images/branching_strategy.png]]
+
+
+#+BEGIN_SRC python
+  import pandas as pd
+
+  pd.DataFrame(
+      {
+      'a': [1,2,3],
+      'b': [1,2,3],
+      }
+  )
+#+END_SRC
 
 
 
